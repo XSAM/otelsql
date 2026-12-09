@@ -31,7 +31,7 @@ config_roots = [".", "example/*"]
 # The latest Go release; CI runs older supported releases by setting
 # MISE_GO_VERSION (see .github/workflows/ci.yaml).
 go = "1.27"
-"aqua:golangci/golangci-lint" = "2.15.0"
+"aqua:golangci/golangci-lint" = "2.16.0"
 
 # ---------------------------------------------------------------------------
 # Per-module tasks
